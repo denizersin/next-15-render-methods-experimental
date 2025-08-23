@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.render-effect {
+  animation: render-effect 1s ease-in-out;
+}
+
+@keyframes render-effect {
+  0% {
+    opacity: .5;
+    background-color: #5e76c6;
+  }
+
+  50% {
+    opacity: .75;
+    background-color: #5e76c6;
+  }
+
+  100% {
+    opacity: 1;
+    background-color: transparent;
+  }
+}
+
+
+.client-only-mount-effect {
+  animation: client-only-mount-effect 1s ease-in-out;
+}
+
+@keyframes client-only-mount-effect {
+  from {
+    scale: 0.9;
+  }
+
+  to {
+    scale: 1;
+  }
+}
