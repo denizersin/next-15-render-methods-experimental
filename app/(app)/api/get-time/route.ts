@@ -6,3 +6,4 @@ export async function GET() {
     const time = await getTime()
     return NextResponse.json({ time })
 }
+

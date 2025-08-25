@@ -16,6 +16,37 @@ export default function Home() {
       <a href="/spa">SPA(href)</a>
       <a href="/ssr">SSR(href)</a>
 
+
+
+
+
+      <a href="/bundle-test/simple-page">Simple Page(href)</a>
+      <a href="/bundle-test/heavy-page">Heavy Page(href)</a>
+      <a href="/bundle-test/heavy-page-dynamic">Heavy Page Dynamic(href)</a>
+
+
+
+
+      <Link href="/bundle-test/simple-page">Simple Page(Link)</Link>
+      <Link href="/bundle-test/heavy-page">Heavy Page(Link)</Link>
+      <Link href="/bundle-test/heavy-page-dynamic">Heavy Page Dynamic(Link)</Link>
+
+
+
+      <Link href="/cache/ssrd-csr">SSRD CSR(Link)</Link>
+      <Link href="/cache/ssrd-csr2">SSRD CSR 2(Link)</Link>
+      <Link href="/cache/ssrd-csr3">SSRD CSR 3(Link)</Link>
+
+
+      <a href="/cache/ssrd-csr">SSRD CSR(href)</a>
+      <a href="/cache/ssrd-csr2">SSRD CSR 2(href)</a>
+      <a href="/cache/ssrd-csr3">SSRD CSR 3(href)</a>
+
+
+
+
+
+
     </div>
   );
 }
